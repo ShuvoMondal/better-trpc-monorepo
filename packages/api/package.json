@@ -1,0 +1,29 @@
+{
+  "name": "@better-trpc-monorepo/api",
+  "exports": {
+    ".": {
+      "default": "./src/index.ts"
+    },
+    "./*": {
+      "default": "./src/*.ts"
+    }
+  },
+  "type": "module",
+  "scripts": {},
+  "devDependencies": {
+    "@types/express": "catalog:",
+    "@better-trpc-monorepo/config": "workspace:*"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "@trpc/server": "catalog:",
+    "@trpc/client": "catalog:",
+    "better-auth": "catalog:",
+    "dotenv": "catalog:",
+    "zod": "catalog:",
+    "@better-trpc-monorepo/auth": "workspace:*",
+    "@better-trpc-monorepo/db": "workspace:*"
+  }
+}

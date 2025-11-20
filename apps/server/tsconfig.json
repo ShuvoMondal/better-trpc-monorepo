@@ -1,0 +1,15 @@
+{
+  "extends": "@better-trpc-monorepo/config/tsconfig.base.json",
+  "compilerOptions": {
+    "composite": true,
+    "outDir": "dist",
+    "baseUrl": ".",
+    "paths": {
+      "@/*": [
+        "./src/*"
+      ]
+    },
+    "jsx": "react-jsx",
+    "strictNullChecks": true
+  }
+}
